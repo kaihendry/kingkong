@@ -5,7 +5,7 @@ jobs:
   pressure-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: go install github.com/rakyll/hey@latest
       - run: docker compose up --wait --detach --quiet-pull
       - run: "curl -si http://localhost:8000/example"
